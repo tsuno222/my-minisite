@@ -13,7 +13,16 @@ HTMLとCSSを使って作成した自己紹介サイトです。
 - CSS
 - Git
 - GitHub
+- git init
+- git add
+- git commit
+- git branch
+- git switch
+- git merge
+- git tag
+- git push
+
 
 ## 学んだこと
-Gitを使ったファイルの管理方法や、
-コミット、ブランチ、マージなどの操作を学びました。
+Gitを使って変更履歴を管理する方法を学びました。
+ブランチを使った開発や、コンフリクトの解消方法も理解しました。
